@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Validation Form</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h2>Enter Your Details</h2>
+    {% if error %}
+        <div class="error">{{ error }}</div>
+    {% endif %}
+    <form method="post" action="/submit">
+        <label>Name:</label>
+        <input type="text" name="name" required><br>
+        <label>Age:</label>
+        <input type="number" name="age" required><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
